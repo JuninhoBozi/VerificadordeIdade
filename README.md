@@ -54,7 +54,7 @@ Já na versão final, optei por experimentar outra abordagem: utilizar `document
 
 ## Como executar
 
-[Clique Aqui!](https://juninhobozi.github.io/ExercicioJavaScript/)
+[Acessar o projeto](https://juninhobozi.github.io/VerificadordeIdade/)
 
 ## Considerações finais
 
